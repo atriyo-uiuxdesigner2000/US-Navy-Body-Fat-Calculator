@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NavyTape — US Navy Body Fat Percentage Calculator</title>
+    <meta
+      name="description"
+      content="Calculate your body fat percentage free with the US Navy tape-measure method. Includes visual guides, metric & imperial auto-conversion, and local progress tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NavyTape" />
+    <meta property="og:title" content="NavyTape — US Navy Body Fat Percentage Calculator" />
+    <meta
+      property="og:description"
+      content="Calculate your body fat percentage free with the US Navy tape-measure method. Includes visual guides, metric & imperial auto-conversion, and local progress tracking."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NavyTape — US Navy Body Fat Percentage Calculator" />
+    <meta
+      name="twitter:description"
+      content="Fast, clutter-free US Navy body fat calculator with inline tape-measure diagrams and local progress tracking."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "NavyTape — US Navy Body Fat Calculator",
+            "applicationCategory": "HealthApplication",
+            "operatingSystem": "All",
+            "description": "Free, 100% client-side US Navy Tape-Measure Body Fat Percentage Calculator with visual tape-measure guides, ACE category breakdown, and private local progress tracking.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How accurate is the US Navy body fat calculator?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "For most adults, the US Navy tape-measure method is accurate within about 3 to 4 percentage points of lab methods like DEXA scans, and it is very reliable for tracking changes over time if you measure the same spot each week."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where should men and women measure their waist?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Men should measure horizontally right across the belly button (navel). Women should measure at the narrowest part of the natural waist, usually just above the belly button."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why do women also enter a hip measurement?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Women naturally store a larger share of essential and subcutaneous fat around the hips and glutes, so the US Navy female formula includes hip circumference for a fair estimate."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my body measurement data sent to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Every calculation runs directly in your browser, and any saved results are stored only on your own device using localStorage."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8F7F4] text-[#1F2937] antialiased selection:bg-[#0F766E]/15 selection:text-[#0F766E]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

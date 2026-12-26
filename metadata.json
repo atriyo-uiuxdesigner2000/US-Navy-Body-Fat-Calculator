@@ -1,0 +1,6 @@
+{
+  "name": "NavyTape — US Navy Body Fat Calculator",
+  "description": "Fast, private, zero-login US Navy tape-measure body fat percentage calculator with visual measurement guides, ACE charts, and local progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
